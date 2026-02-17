@@ -1,0 +1,144 @@
+/* ===== General Page Styling ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+}
+
+/* ===== Main Title ===== */
+h1 {
+    color: #1a237e;
+    margin-bottom: 20px;
+}
+
+/* ===== Section Headings ===== */
+h2 {
+    margin-top: 40px;
+    color: #283593;
+}
+
+/* ===== Control Panel ===== */
+.controls {
+    background: #ffffff;
+    padding: 25px;
+    margin: 20px auto;
+    width: 65%;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Input Field ===== */
+input[type="number"] {
+    padding: 8px;
+    width: 80px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ===== Buttons ===== */
+button {
+    padding: 10px 18px;
+    margin: 8px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: #3949ab;
+    color: white;
+}
+
+/* Hover Effect */
+button:hover {
+    background-color: #1e88e5;
+    transform: translateY(-2px);
+}
+
+/* Active Click Effect */
+button:active {
+    transform: scale(0.95);
+}
+
+/* ===== Array Display ===== */
+#arrayDisplay {
+    margin-top: 20px;
+    padding: 15px;
+    background: #ffffff;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+    font-weight: 500;
+    color: #37474f;
+}
+
+/* ===== Tables ===== */
+table {
+    margin: 20px auto;
+    width: 85%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* Table Header */
+th {
+    background-color: #3949ab;
+    color: white;
+    padding: 12px;
+}
+
+/* Table Cells */
+td {
+    padding: 10px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Alternate Row Coloring */
+tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+/* ===== Chart Canvas Styling ===== */
+canvas {
+    margin-top: 30px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* ===== Conclusion Section ===== */
+p {
+    width: 80%;
+    margin: 20px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    line-height: 1.6;
+    color: #424242;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+    .controls {
+        width: 95%;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    #arrayDisplay, p {
+        width: 95%;
+    }
+}

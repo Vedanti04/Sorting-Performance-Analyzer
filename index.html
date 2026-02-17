@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sorting Performance Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Sorting Algorithms Performance Analyzer</h1>
+
+    <div class="controls">
+        <label>Array Size:</label>
+        <input type="number" id="arraySize" value="10" min="5" max="100">
+
+        <br><br>
+
+        <button onclick="generateArray()">Random Array</button>
+        <button onclick="generateBestCase()">Best Case</button>
+        <button onclick="generateWorstCase()">Worst Case</button>
+
+        <br><br>
+
+        <button onclick="analyzeSorting()">Analyze Sorting</button>
+    </div>
+
+    <div id="arrayDisplay"></div>
+
+    <h2>Performance Results</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Algorithm</th>
+                <th>Comparisons</th>
+                <th>Swaps</th>
+                <th>Time (ms)</th>
+            </tr>
+        </thead>
+        <tbody id="resultsBody"></tbody>
+    </table>
+
+    <h2>Time Complexity Analysis</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Algorithm</th>
+                <th>Best Case</th>
+                <th>Average Case</th>
+                <th>Worst Case</th>
+                <th>Space Complexity</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Bubble Sort</td>
+                <td>O(n)</td>
+                <td>O(n²)</td>
+                <td>O(n²)</td>
+                <td>O(1)</td>
+            </tr>
+            <tr>
+                <td>Selection Sort</td>
+                <td>O(n²)</td>
+                <td>O(n²)</td>
+                <td>O(n²)</td>
+                <td>O(1)</td>
+            </tr>
+            <tr>
+                <td>Insertion Sort</td>
+                <td>O(n)</td>
+                <td>O(n²)</td>
+                <td>O(n²)</td>
+                <td>O(1)</td>
+            </tr>
+            <tr>
+                <td>Quick Sort</td>
+                <td>O(n log n)</td>
+                <td>O(n log n)</td>
+                <td>O(n²)</td>
+                <td>O(log n)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Performance Graph</h2>
+    <canvas id="performanceChart"></canvas>
+
+    <h2>Conclusion</h2>
+    <p>
+        From the experimental results, Quick Sort generally performs better 
+        for larger inputs due to its average O(n log n) complexity. 
+        Bubble and Selection Sort show higher comparison counts and are inefficient 
+        for large datasets. Insertion Sort performs efficiently for nearly sorted arrays.
+    </p>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
